@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sreegd.sadhanasetu",
+      "sha256_cert_fingerprints": ["47:38:BF:78:42:0F:60:2F:D0:6C:71:B2:42:3C:CC:53:6F:1A:B9:AA:D5:AE:D2:D4:5E:44:35:64:7F:2D:E3:F5"]
+    }
+  }
+]
